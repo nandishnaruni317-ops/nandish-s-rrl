@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <!-- Browser and page information goes in the head. -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Macroscopic HTML Structure</title>
+</head>
+<body>
+  <!-- The header introduces the site and usually contains its main navigation. -->
+  <header>
+    <h1>My Website</h1>
+    <nav aria-label="Main navigation">
+      <a href="#about">About</a>
+      <a href="#topics">Topics</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Main contains the unique, central content of this page. -->
+  <main>
+    <section id="about">
+      <h2>About this page</h2>
+      <p>This section introduces the page and its purpose.</p>
+    </section>
+
+    <section id="topics">
+      <h2>Topics</h2>
+      <article>
+        <h3>A topic or standalone piece</h3>
+        <p>An article can hold content that makes sense on its own.</p>
+      </article>
+    </section>
+
+    <!-- Aside is optional and holds related, secondary information. -->
+    <aside>
+      <h2>Related information</h2>
+      <p>Use this area for supporting links or notes.</p>
+    </aside>
+  </main>
+
+  <!-- The footer holds supporting information about the site or page. -->
+  <footer id="contact">
+    <p>Contact: hello@example.com</p>
+    <p>&copy; 2026 My Website</p>
+  </footer>
+</body>
+</html>
